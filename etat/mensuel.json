@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "date_debut": "2026-11-03",
+ "derniere_date": "2026-12-11",
+ "bot": {
+  "cash": 20.78917798416203,
+  "positions": [
+   {
+    "symbole": "MA",
+    "date_entree": "2026-12-07",
+    "prix_entree": 674.55,
+    "actions": 0.028803,
+    "cout": 20.43,
+    "stop": 646.5571,
+    "objectif": 730.5358,
+    "jours": 4,
+    "dernier_cours": 661.33
+   },
+   {
+    "symbole": "V",
+    "date_entree": "2026-12-07",
+    "prix_entree": 433.56,
+    "actions": 0.044812,
+    "cout": 20.43,
+    "stop": 416.1414,
+    "objectif": 468.3972,
+    "jours": 4,
+    "dernier_cours": 429.4
+   },
+   {
+    "symbole": "PG",
+    "date_entree": "2026-12-08",
+    "prix_entree": 177.08,
+    "actions": 0.105736,
+    "cout": 19.72,
+    "stop": 171.9105,
+    "objectif": 187.419,
+    "jours": 3,
+    "dernier_cours": 173.06
+   },
+   {
+    "symbole": "META",
+    "date_entree": "2026-12-08",
+    "prix_entree": 660.62,
+    "actions": 0.017653,
+    "cout": 12.66,
+    "stop": 607.5886,
+    "objectif": 766.6828,
+    "jours": 3,
+    "dernier_cours": 687.34
+   }
+  ],
+  "transactions": [
+   {
+    "symbole": "MA",
+    "date_entree": "2026-11-04",
+    "prix_entree": 672.68,
+    "actions": 0.016685,
+    "cout": 12.22,
+    "stop": 644.9943,
+    "objectif": 728.0514,
+    "jours": 2,
+    "dernier_cours": 652.7,
+    "date_sortie": "2026-11-06",
+    "prix_sortie": 642.25,
+    "motif": "stop (ouverture sous le stop)",
+    "pnl": -2.5
+   },
+   {
+    "symbole": "AMZN",
+    "date_entree": "2026-11-10",
+    "prix_entree": 270.87,
+    "actions": 0.023798,
+    "cout": 7.45,
+    "stop": 249.5171,
+    "objectif": 313.5758,
+    "jours": 8,
+    "dernier_cours": 246.82,
+    "date_sortie": "2026-11-20",
+    "prix_sortie": 249.5171,
+    "motif": "stop",
+    "pnl": -2.51
+   },
+   {
+    "symbole": "LLY",
+    "date_entree": "2026-11-04",
+    "prix_entree": 1417.99,
+    "actions": 0.006034,
+    "cout": 9.56,
+    "stop": 1324.9871,
+    "objectif": 1603.9958,
+    "jours": 20,
+    "dernier_cours": 1390.95,
+    "date_sortie": "2026-12-03",
+    "prix_sortie": 1390.95,
+    "motif": "20 séances écoulées",
+    "pnl": -2.17
+   },
+   {
+    "symbole": "TSLA",
+    "date_entree": "2026-12-03",
+    "prix_entree": 424.76,
+    "actions": 0.025912,
+    "cout": 12.01,
+    "stop": 386.0871,
+    "objectif": 502.1058,
+    "jours": 2,
+    "dernier_cours": 368.12,
+    "date_sortie": "2026-12-07",
+    "prix_sortie": 370.81,
+    "motif": "stop (ouverture sous le stop)",
+    "pnl": -3.4
+   },
+   {
+    "symbole": "PG",
+    "date_entree": "2026-11-09",
+    "prix_entree": 168.32,
+    "actions": 0.062471,
+    "cout": 11.52,
+    "stop": 160.4593,
+    "objectif": 184.0414,
+    "jours": 20,
+    "dernier_cours": 177.08,
+    "date_sortie": "2026-12-08",
+    "prix_sortie": 177.08,
+    "motif": "20 séances écoulées",
+    "pnl": -1.46
+   },
+   {
+    "symbole": "KO",
+    "date_entree": "2026-11-09",
+    "prix_entree": 96.03,
+    "actions": 0.109497,
+    "cout": 11.52,
+    "stop": 92.1029,
+    "objectif": 103.8842,
+    "jours": 20,
+    "dernier_cours": 97.05,
+    "date_sortie": "2026-12-08",
+    "prix_sortie": 97.05,
+    "motif": "20 séances écoulées",
+    "pnl": -1.89
+   },
+   {
+    "symbole": "AAPL",
+    "date_entree": "2026-11-11",
+    "prix_entree": 355.63,
+    "actions": 0.025959,
+    "cout": 10.23,
+    "stop": 336.4671,
+    "objectif": 393.9558,
+    "jours": 20,
+    "dernier_cours": 341.43,
+    "date_sortie": "2026-12-10",
+    "prix_sortie": 341.43,
+    "motif": "20 séances écoulées",
+    "pnl": -2.37
+   }
+  ],
+  "frais": 18.0,
+  "ordres": 18
+ },
+ "indice": {
+  "cash": 0.0,
+  "parts": 0.14505383423326898,
+  "frais": 2.0,
+  "ordres": 2,
+  "achats": [
+   {
+    "date": "2026-11-03",
+    "montant": 55.12,
+    "prix": 754.35,
+    "parts": 0.07307
+   },
+   {
+    "date": "2026-12-01",
+    "montant": 53.2,
+    "prix": 739.05,
+    "parts": 0.071984
+   }
+  ]
+ },
+ "verse_eur": 100.0,
+ "versements": [
+  {
+   "mois": "2026-11",
+   "date": "2026-11-03",
+   "eur": 50.0,
+   "taux": 1.1225,
+   "usd": 56.12
+  },
+  {
+   "mois": "2026-12",
+   "date": "2026-12-01",
+   "eur": 50.0,
+   "taux": 1.084,
+   "usd": 54.2
+  }
+ ],
+ "historique": [
+  {
+   "date": "2026-11-03",
+   "bot_usd": 56.12,
+   "indice_usd": 55.12,
+   "taux": 1.1225,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": 56.12
+  },
+  {
+   "date": "2026-11-04",
+   "bot_usd": 54.12,
+   "indice_usd": 56.03,
+   "taux": 1.1257,
+   "verse_eur": 50.0,
+   "achats": [
+    "LLY",
+    "MA"
+   ],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-05",
+   "bot_usd": 53.52,
+   "indice_usd": 53.56,
+   "taux": 1.122,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-06",
+   "bot_usd": 52.23,
+   "indice_usd": 53.73,
+   "taux": 1.1145,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [
+    [
+     "MA",
+     -2.5
+    ]
+   ],
+   "versement": null
+  },
+  {
+   "date": "2026-11-09",
+   "bot_usd": 50.58,
+   "indice_usd": 55.0,
+   "taux": 1.1227,
+   "verse_eur": 50.0,
+   "achats": [
+    "PG",
+    "KO"
+   ],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-10",
+   "bot_usd": 49.82,
+   "indice_usd": 54.8,
+   "taux": 1.1154,
+   "verse_eur": 50.0,
+   "achats": [
+    "AMZN"
+   ],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-11",
+   "bot_usd": 48.74,
+   "indice_usd": 55.52,
+   "taux": 1.1093,
+   "verse_eur": 50.0,
+   "achats": [
+    "AAPL"
+   ],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-12",
+   "bot_usd": 48.7,
+   "indice_usd": 55.32,
+   "taux": 1.1059,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-13",
+   "bot_usd": 49.13,
+   "indice_usd": 55.12,
+   "taux": 1.1028,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-16",
+   "bot_usd": 48.98,
+   "indice_usd": 54.07,
+   "taux": 1.1004,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-17",
+   "bot_usd": 48.71,
+   "indice_usd": 53.52,
+   "taux": 1.1001,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-18",
+   "bot_usd": 48.59,
+   "indice_usd": 53.36,
+   "taux": 1.0975,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-19",
+   "bot_usd": 47.7,
+   "indice_usd": 52.31,
+   "taux": 1.097,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-20",
+   "bot_usd": 46.51,
+   "indice_usd": 50.4,
+   "taux": 1.097,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [
+    [
+     "AMZN",
+     -2.51
+    ]
+   ],
+   "versement": null
+  },
+  {
+   "date": "2026-11-23",
+   "bot_usd": 46.67,
+   "indice_usd": 52.78,
+   "taux": 1.0915,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-24",
+   "bot_usd": 47.43,
+   "indice_usd": 52.52,
+   "taux": 1.0948,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-25",
+   "bot_usd": 47.42,
+   "indice_usd": 52.37,
+   "taux": 1.0973,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-27",
+   "bot_usd": 47.46,
+   "indice_usd": 53.22,
+   "taux": 1.0939,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-11-30",
+   "bot_usd": 47.2,
+   "indice_usd": 53.55,
+   "taux": 1.0896,
+   "verse_eur": 50.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-12-01",
+   "bot_usd": 100.95,
+   "indice_usd": 107.2,
+   "taux": 1.084,
+   "verse_eur": 100.0,
+   "achats": [],
+   "ventes": [],
+   "versement": 54.2
+  },
+  {
+   "date": "2026-12-02",
+   "bot_usd": 101.35,
+   "indice_usd": 107.17,
+   "taux": 1.0824,
+   "verse_eur": 100.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-12-03",
+   "bot_usd": 99.21,
+   "indice_usd": 107.22,
+   "taux": 1.0804,
+   "verse_eur": 100.0,
+   "achats": [
+    "TSLA"
+   ],
+   "ventes": [
+    [
+     "LLY",
+     -2.17
+    ]
+   ],
+   "versement": null
+  },
+  {
+   "date": "2026-12-04",
+   "bot_usd": 98.96,
+   "indice_usd": 105.61,
+   "taux": 1.0813,
+   "verse_eur": 100.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-12-07",
+   "bot_usd": 95.14,
+   "indice_usd": 104.6,
+   "taux": 1.0848,
+   "verse_eur": 100.0,
+   "achats": [
+    "MA",
+    "V"
+   ],
+   "ventes": [
+    [
+     "TSLA",
+     -3.4
+    ]
+   ],
+   "versement": null
+  },
+  {
+   "date": "2026-12-08",
+   "bot_usd": 91.62,
+   "indice_usd": 105.07,
+   "taux": 1.0862,
+   "verse_eur": 100.0,
+   "achats": [
+    "PG",
+    "META"
+   ],
+   "ventes": [
+    [
+     "PG",
+     -1.46
+    ],
+    [
+     "KO",
+     -1.89
+    ]
+   ],
+   "versement": null
+  },
+  {
+   "date": "2026-12-09",
+   "bot_usd": 91.43,
+   "indice_usd": 105.13,
+   "taux": 1.0886,
+   "verse_eur": 100.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  },
+  {
+   "date": "2026-12-10",
+   "bot_usd": 89.02,
+   "indice_usd": 102.05,
+   "taux": 1.0837,
+   "verse_eur": 100.0,
+   "achats": [],
+   "ventes": [
+    [
+     "AAPL",
+     -2.37
+    ]
+   ],
+   "versement": null
+  },
+  {
+   "date": "2026-12-11",
+   "bot_usd": 89.51,
+   "indice_usd": 102.31,
+   "taux": 1.0762,
+   "verse_eur": 100.0,
+   "achats": [],
+   "ventes": [],
+   "versement": null
+  }
+ ],
+ "taux": 1.0762,
+ "erreurs": [],
+ "derniere_execution": "2026-12-12 04:17"
+}

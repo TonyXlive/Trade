@@ -1,0 +1,2482 @@
+{
+ "version": 1,
+ "date_debut": "2026-10-30",
+ "derniere_date": "2026-12-11",
+ "cash": 3887.5948093500006,
+ "parts_indice": 13.23241412163235,
+ "positions": [
+  {
+   "symbole": "PG",
+   "date_entree": "2026-12-03",
+   "prix_entree": 175.2376,
+   "actions": 11,
+   "cout": 1927.61,
+   "stop": 169.6714,
+   "objectif": 186.3699,
+   "jours": 6,
+   "dernier_cours": 173.06,
+   "perte_max": 61.23
+  },
+  {
+   "symbole": "MA",
+   "date_entree": "2026-12-07",
+   "prix_entree": 674.8873,
+   "actions": 2,
+   "cout": 1349.77,
+   "stop": 646.5571,
+   "objectif": 731.5476,
+   "jours": 4,
+   "dernier_cours": 661.33,
+   "perte_max": 56.66
+  },
+  {
+   "symbole": "V",
+   "date_entree": "2026-12-07",
+   "prix_entree": 433.7768,
+   "actions": 4,
+   "cout": 1735.11,
+   "stop": 416.1414,
+   "objectif": 469.0475,
+   "jours": 4,
+   "dernier_cours": 429.4,
+   "perte_max": 70.54
+  },
+  {
+   "symbole": "META",
+   "date_entree": "2026-12-08",
+   "prix_entree": 660.9503,
+   "actions": 1,
+   "cout": 660.95,
+   "stop": 607.5886,
+   "objectif": 767.6737,
+   "jours": 3,
+   "dernier_cours": 687.34,
+   "perte_max": 53.36
+  }
+ ],
+ "transactions": [
+  {
+   "symbole": "XOM",
+   "date_entree": "2026-10-30",
+   "prix_entree": 187.3436,
+   "actions": 10,
+   "cout": 1873.44,
+   "stop": 178.9771,
+   "objectif": 204.0767,
+   "jours": 2,
+   "dernier_cours": 177.46,
+   "perte_max": 83.67,
+   "date_sortie": "2026-11-03",
+   "prix_sortie": 177.911,
+   "motif": "stop (ouverture sous le stop)",
+   "pnl": -94.33,
+   "r": -1.13
+  },
+  {
+   "symbole": "MSFT",
+   "date_entree": "2026-11-04",
+   "prix_entree": 556.0779,
+   "actions": 3,
+   "cout": 1668.23,
+   "stop": 525.7486,
+   "objectif": 616.7365,
+   "jours": 2,
+   "dernier_cours": 530.61,
+   "perte_max": 90.99,
+   "date_sortie": "2026-11-06",
+   "prix_sortie": 525.4272,
+   "motif": "stop (ouverture sous le stop)",
+   "pnl": -91.95,
+   "r": -1.01
+  },
+  {
+   "symbole": "MA",
+   "date_entree": "2026-11-02",
+   "prix_entree": 658.429,
+   "actions": 3,
+   "cout": 1975.29,
+   "stop": 632.7571,
+   "objectif": 709.7729,
+   "jours": 13,
+   "dernier_cours": 626.5,
+   "perte_max": 77.02,
+   "date_sortie": "2026-11-19",
+   "prix_sortie": 632.4407,
+   "motif": "stop",
+   "pnl": -77.97,
+   "r": -1.01
+  },
+  {
+   "symbole": "V",
+   "date_entree": "2026-11-02",
+   "prix_entree": 425.7228,
+   "actions": 4,
+   "cout": 1702.89,
+   "stop": 409.7714,
+   "objectif": 457.6255,
+   "jours": 13,
+   "dernier_cours": 402.25,
+   "perte_max": 63.81,
+   "date_sortie": "2026-11-19",
+   "prix_sortie": 409.5665,
+   "motif": "stop",
+   "pnl": -64.62,
+   "r": -1.01
+  },
+  {
+   "symbole": "LLY",
+   "date_entree": "2026-10-30",
+   "prix_entree": 1418.2488,
+   "actions": 1,
+   "cout": 1418.25,
+   "stop": 1321.0571,
+   "objectif": 1612.6321,
+   "jours": 20,
+   "dernier_cours": 1394.3199,
+   "perte_max": 97.19,
+   "date_sortie": "2026-11-30",
+   "prix_sortie": 1393.6227,
+   "motif": "20 jours écoulés",
+   "pnl": -24.63,
+   "r": -0.25
+  },
+  {
+   "symbole": "PG",
+   "date_entree": "2026-11-04",
+   "prix_entree": 167.4037,
+   "actions": 11,
+   "cout": 1841.44,
+   "stop": 160.2671,
+   "objectif": 181.6768,
+   "jours": 20,
+   "dernier_cours": 175.15,
+   "perte_max": 78.5,
+   "date_sortie": "2026-12-03",
+   "prix_sortie": 175.0624,
+   "motif": "20 jours écoulés",
+   "pnl": 84.25,
+   "r": 1.07
+  },
+  {
+   "symbole": "TSLA",
+   "date_entree": "2026-12-03",
+   "prix_entree": 424.9724,
+   "actions": 2,
+   "cout": 849.94,
+   "stop": 386.0871,
+   "objectif": 502.7429,
+   "jours": 2,
+   "dernier_cours": 368.12,
+   "perte_max": 77.77,
+   "date_sortie": "2026-12-07",
+   "prix_sortie": 370.6246,
+   "motif": "stop (ouverture sous le stop)",
+   "pnl": -108.69,
+   "r": -1.4
+  },
+  {
+   "symbole": "KO",
+   "date_entree": "2026-11-09",
+   "prix_entree": 96.078,
+   "actions": 20,
+   "cout": 1921.56,
+   "stop": 92.1029,
+   "objectif": 104.0282,
+   "jours": 20,
+   "dernier_cours": 97.05,
+   "perte_max": 79.5,
+   "date_sortie": "2026-12-08",
+   "prix_sortie": 97.0015,
+   "motif": "20 jours écoulés",
+   "pnl": 18.47,
+   "r": 0.23
+  },
+  {
+   "symbole": "AAPL",
+   "date_entree": "2026-11-27",
+   "prix_entree": 358.7193,
+   "actions": 5,
+   "cout": 1793.6,
+   "stop": 342.9929,
+   "objectif": 390.172,
+   "jours": 9,
+   "dernier_cours": 341.43,
+   "perte_max": 78.63,
+   "date_sortie": "2026-12-10",
+   "prix_sortie": 342.8214,
+   "motif": "stop",
+   "pnl": -79.49,
+   "r": -1.01
+  }
+ ],
+ "historique": [
+  {
+   "date": "2026-10-30",
+   "valeur": 9998.35,
+   "indice": 10000.0,
+   "entrees": [
+    "LLY",
+    "XOM"
+   ],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-02",
+   "valeur": 9914.16,
+   "indice": 9952.1,
+   "entrees": [
+    "MA",
+    "V"
+   ],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-03",
+   "valeur": 9841.84,
+   "indice": 9981.87,
+   "entrees": [],
+   "sorties": [
+    [
+     "XOM",
+     -94.33
+    ]
+   ],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-04",
+   "valeur": 9989.8,
+   "indice": 10146.75,
+   "entrees": [
+    "PG",
+    "MSFT"
+   ],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-05",
+   "valeur": 9768.31,
+   "indice": 9699.36,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-06",
+   "valeur": 9697.95,
+   "indice": 9729.66,
+   "entrees": [],
+   "sorties": [
+    [
+     "MSFT",
+     -91.95
+    ]
+   ],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-09",
+   "valeur": 9794.43,
+   "indice": 9959.91,
+   "entrees": [
+    "KO"
+   ],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-10",
+   "valeur": 9848.56,
+   "indice": 9923.25,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-11",
+   "valeur": 9871.74,
+   "indice": 10054.12,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-12",
+   "valeur": 9817.74,
+   "indice": 10018.53,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-13",
+   "valeur": 9937.2,
+   "indice": 9982.14,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-16",
+   "valeur": 9969.75,
+   "indice": 9791.32,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-17",
+   "valeur": 9838.83,
+   "indice": 9691.95,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-18",
+   "valeur": 9763.02,
+   "indice": 9662.31,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-19",
+   "valeur": 9609.15,
+   "indice": 9472.69,
+   "entrees": [],
+   "sorties": [
+    [
+     "MA",
+     -77.97
+    ],
+    [
+     "V",
+     -64.62
+    ]
+   ],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-20",
+   "valeur": 9639.86,
+   "indice": 9127.85,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-23",
+   "valeur": 9637.68,
+   "indice": 9557.64,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-24",
+   "valeur": 9747.04,
+   "indice": 9511.19,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-25",
+   "valeur": 9739.43,
+   "indice": 9483.67,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-27",
+   "valeur": 9730.82,
+   "indice": 9637.43,
+   "entrees": [
+    "AAPL"
+   ],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-11-30",
+   "valeur": 9681.26,
+   "indice": 9698.3,
+   "entrees": [],
+   "sorties": [
+    [
+     "LLY",
+     -24.63
+    ]
+   ],
+   "bloque": false
+  },
+  {
+   "date": "2026-12-01",
+   "valeur": 9617.67,
+   "indice": 9779.42,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-12-02",
+   "valeur": 9653.77,
+   "indice": 9776.9,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-12-03",
+   "valeur": 9645.46,
+   "indice": 9781.14,
+   "entrees": [
+    "TSLA",
+    "PG"
+   ],
+   "sorties": [
+    [
+     "PG",
+     84.25
+    ]
+   ],
+   "bloque": false
+  },
+  {
+   "date": "2026-12-04",
+   "valeur": 9637.77,
+   "indice": 9634.26,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-12-07",
+   "valeur": 9596.32,
+   "indice": 9542.42,
+   "entrees": [
+    "MA",
+    "V"
+   ],
+   "sorties": [
+    [
+     "TSLA",
+     -108.69
+    ]
+   ],
+   "bloque": false
+  },
+  {
+   "date": "2026-12-08",
+   "valeur": 9656.98,
+   "indice": 9585.03,
+   "entrees": [
+    "META"
+   ],
+   "sorties": [
+    [
+     "KO",
+     18.47
+    ]
+   ],
+   "bloque": false
+  },
+  {
+   "date": "2026-12-09",
+   "valeur": 9640.12,
+   "indice": 9590.19,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  },
+  {
+   "date": "2026-12-10",
+   "valeur": 9496.68,
+   "indice": 9309.0,
+   "entrees": [],
+   "sorties": [
+    [
+     "AAPL",
+     -79.49
+    ]
+   ],
+   "bloque": false
+  },
+  {
+   "date": "2026-12-11",
+   "valeur": 9518.85,
+   "indice": 9332.69,
+   "entrees": [],
+   "sorties": [],
+   "bloque": false
+  }
+ ],
+ "erreurs": [],
+ "pic": 10000.0,
+ "derniere_execution": "2026-12-12 04:17",
+ "stop_actif": false,
+ "variantes": {
+  "Stop plus serré": {
+   "version": 1,
+   "date_debut": "2026-11-02",
+   "derniere_date": "2026-12-11",
+   "cash": 3293.0351502499993,
+   "parts_indice": 13.296104241457252,
+   "positions": [
+    {
+     "symbole": "PG",
+     "date_entree": "2026-12-03",
+     "prix_entree": 175.2376,
+     "actions": 10,
+     "cout": 1752.38,
+     "stop": 171.0411,
+     "objectif": 183.6305,
+     "jours": 6,
+     "dernier_cours": 173.06,
+     "perte_max": 41.96
+    },
+    {
+     "symbole": "MA",
+     "date_entree": "2026-12-07",
+     "prix_entree": 674.8873,
+     "actions": 2,
+     "cout": 1349.77,
+     "stop": 653.5554,
+     "objectif": 717.551,
+     "jours": 4,
+     "dernier_cours": 661.33,
+     "perte_max": 42.66
+    },
+    {
+     "symbole": "V",
+     "date_entree": "2026-12-07",
+     "prix_entree": 433.7768,
+     "actions": 4,
+     "cout": 1735.11,
+     "stop": 420.4961,
+     "objectif": 460.3381,
+     "jours": 4,
+     "dernier_cours": 429.4,
+     "perte_max": 53.12
+    },
+    {
+     "symbole": "META",
+     "date_entree": "2026-12-08",
+     "prix_entree": 660.9503,
+     "actions": 2,
+     "cout": 1321.9,
+     "stop": 620.8464,
+     "objectif": 741.1581,
+     "jours": 3,
+     "dernier_cours": 687.34,
+     "perte_max": 80.21
+    }
+   ],
+   "transactions": [
+    {
+     "symbole": "MA",
+     "date_entree": "2026-11-02",
+     "prix_entree": 658.429,
+     "actions": 3,
+     "cout": 1975.29,
+     "stop": 639.0929,
+     "objectif": 697.1013,
+     "jours": 4,
+     "dernier_cours": 652.7,
+     "perte_max": 58.01,
+     "date_sortie": "2026-11-06",
+     "prix_sortie": 638.7734,
+     "motif": "stop",
+     "pnl": -58.97,
+     "r": -1.02
+    },
+    {
+     "symbole": "V",
+     "date_entree": "2026-11-02",
+     "prix_entree": 425.7228,
+     "actions": 4,
+     "cout": 1702.89,
+     "stop": 413.7061,
+     "objectif": 449.7561,
+     "jours": 4,
+     "dernier_cours": 422.65,
+     "perte_max": 48.07,
+     "date_sortie": "2026-11-06",
+     "prix_sortie": 413.4992,
+     "motif": "stop",
+     "pnl": -48.89,
+     "r": -1.02
+    },
+    {
+     "symbole": "LLY",
+     "date_entree": "2026-11-04",
+     "prix_entree": 1418.699,
+     "actions": 1,
+     "cout": 1418.7,
+     "stop": 1348.2378,
+     "objectif": 1559.6214,
+     "jours": 2,
+     "dernier_cours": 1354.0,
+     "perte_max": 70.46,
+     "date_sortie": "2026-11-06",
+     "prix_sortie": 1347.5637,
+     "motif": "stop",
+     "pnl": -71.14,
+     "r": -1.01
+    },
+    {
+     "symbole": "AMZN",
+     "date_entree": "2026-11-10",
+     "prix_entree": 271.0054,
+     "actions": 6,
+     "cout": 1626.03,
+     "stop": 254.8554,
+     "objectif": 303.3055,
+     "jours": 5,
+     "dernier_cours": 257.89,
+     "perte_max": 96.9,
+     "date_sortie": "2026-11-17",
+     "prix_sortie": 254.728,
+     "motif": "stop",
+     "pnl": -97.66,
+     "r": -1.01
+    },
+    {
+     "symbole": "JNJ",
+     "date_entree": "2026-11-09",
+     "prix_entree": 282.2511,
+     "actions": 6,
+     "cout": 1693.51,
+     "stop": 270.3714,
+     "objectif": 306.0104,
+     "jours": 8,
+     "dernier_cours": 267.14,
+     "perte_max": 71.28,
+     "date_sortie": "2026-11-19",
+     "prix_sortie": 269.4752,
+     "motif": "stop (ouverture sous le stop)",
+     "pnl": -76.66,
+     "r": -1.08
+    },
+    {
+     "symbole": "LLY",
+     "date_entree": "2026-11-10",
+     "prix_entree": 1433.0061,
+     "actions": 1,
+     "cout": 1433.01,
+     "stop": 1351.9382,
+     "objectif": 1595.142,
+     "jours": 7,
+     "dernier_cours": 1351.12,
+     "perte_max": 81.07,
+     "date_sortie": "2026-11-19",
+     "prix_sortie": 1351.2622,
+     "motif": "stop",
+     "pnl": -81.75,
+     "r": -1.01
+    },
+    {
+     "symbole": "PG",
+     "date_entree": "2026-11-04",
+     "prix_entree": 167.4037,
+     "actions": 12,
+     "cout": 2008.84,
+     "stop": 162.0304,
+     "objectif": 178.1502,
+     "jours": 20,
+     "dernier_cours": 175.15,
+     "perte_max": 64.48,
+     "date_sortie": "2026-12-03",
+     "prix_sortie": 175.0624,
+     "motif": "20 jours écoulés",
+     "pnl": 91.91,
+     "r": 1.43
+    },
+    {
+     "symbole": "AAPL",
+     "date_entree": "2026-11-27",
+     "prix_entree": 358.7193,
+     "actions": 5,
+     "cout": 1793.6,
+     "stop": 346.8796,
+     "objectif": 382.3986,
+     "jours": 4,
+     "dernier_cours": 346.85,
+     "perte_max": 59.2,
+     "date_sortie": "2026-12-03",
+     "prix_sortie": 346.7062,
+     "motif": "stop",
+     "pnl": -60.07,
+     "r": -1.01
+    },
+    {
+     "symbole": "TSLA",
+     "date_entree": "2026-12-03",
+     "prix_entree": 424.9724,
+     "actions": 3,
+     "cout": 1274.92,
+     "stop": 395.7554,
+     "objectif": 483.4063,
+     "jours": 2,
+     "dernier_cours": 368.12,
+     "perte_max": 87.65,
+     "date_sortie": "2026-12-07",
+     "prix_sortie": 370.6246,
+     "motif": "stop (ouverture sous le stop)",
+     "pnl": -163.05,
+     "r": -1.86
+    },
+    {
+     "symbole": "KO",
+     "date_entree": "2026-11-09",
+     "prix_entree": 96.078,
+     "actions": 20,
+     "cout": 1921.56,
+     "stop": 93.0846,
+     "objectif": 102.0648,
+     "jours": 20,
+     "dernier_cours": 97.05,
+     "perte_max": 59.87,
+     "date_sortie": "2026-12-08",
+     "prix_sortie": 97.0015,
+     "motif": "20 jours écoulés",
+     "pnl": 18.47,
+     "r": 0.31
+    }
+   ],
+   "historique": [
+    {
+     "date": "2026-11-02",
+     "valeur": 9998.16,
+     "indice": 10000.0,
+     "entrees": [
+      "MA",
+      "V"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-03",
+     "valeur": 9945.04,
+     "indice": 10029.92,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-04",
+     "valeur": 10084.43,
+     "indice": 10195.59,
+     "entrees": [
+      "LLY",
+      "PG"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-05",
+     "valeur": 9922.33,
+     "indice": 9746.04,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-06",
+     "valeur": 9796.96,
+     "indice": 9776.49,
+     "entrees": [],
+     "sorties": [
+      [
+       "MA",
+       -58.97
+      ],
+      [
+       "V",
+       -48.89
+      ],
+      [
+       "LLY",
+       -71.14
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-09",
+     "valeur": 9830.19,
+     "indice": 10007.84,
+     "entrees": [
+      "KO",
+      "JNJ"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-10",
+     "valeur": 9842.36,
+     "indice": 9971.01,
+     "entrees": [
+      "LLY",
+      "AMZN"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-11",
+     "valeur": 9818.26,
+     "indice": 10102.51,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-12",
+     "valeur": 9836.25,
+     "indice": 10066.75,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-13",
+     "valeur": 9918.61,
+     "indice": 10030.18,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-16",
+     "valeur": 9877.36,
+     "indice": 9838.45,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-17",
+     "valeur": 9790.61,
+     "indice": 9738.6,
+     "entrees": [],
+     "sorties": [
+      [
+       "AMZN",
+       -97.66
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-18",
+     "valeur": 9690.65,
+     "indice": 9708.82,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-19",
+     "valeur": 9570.53,
+     "indice": 9518.28,
+     "entrees": [],
+     "sorties": [
+      [
+       "JNJ",
+       -76.66
+      ],
+      [
+       "LLY",
+       -81.75
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-20",
+     "valeur": 9606.77,
+     "indice": 9171.79,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-23",
+     "valeur": 9587.33,
+     "indice": 9603.64,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-24",
+     "valeur": 9656.57,
+     "indice": 9556.97,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-25",
+     "valeur": 9665.09,
+     "indice": 9529.32,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-27",
+     "valeur": 9655.95,
+     "indice": 9683.82,
+     "entrees": [
+      "AAPL"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-30",
+     "valeur": 9605.25,
+     "indice": 9744.98,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-01",
+     "valeur": 9540.72,
+     "indice": 9826.49,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-02",
+     "valeur": 9579.12,
+     "indice": 9823.96,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-03",
+     "valeur": 9570.69,
+     "indice": 9828.21,
+     "entrees": [
+      "TSLA",
+      "PG"
+     ],
+     "sorties": [
+      [
+       "PG",
+       91.91
+      ],
+      [
+       "AAPL",
+       -60.07
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-04",
+     "valeur": 9553.06,
+     "indice": 9680.63,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-07",
+     "valeur": 9452.75,
+     "indice": 9588.35,
+     "entrees": [
+      "MA",
+      "V"
+     ],
+     "sorties": [
+      [
+       "TSLA",
+       -163.05
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-08",
+     "valeur": 9489.82,
+     "indice": 9631.17,
+     "entrees": [
+      "META"
+     ],
+     "sorties": [
+      [
+       "KO",
+       18.47
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-09",
+     "valeur": 9472.96,
+     "indice": 9636.35,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-10",
+     "valeur": 9377.74,
+     "indice": 9353.81,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-11",
+     "valeur": 9438.58,
+     "indice": 9377.61,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    }
+   ],
+   "erreurs": [],
+   "pic": 10084.429999999998,
+   "reglages": {
+    "atr_stop": 1.5
+   },
+   "dernier_lot": [
+    "2026-12-11"
+   ]
+  },
+  "Stop plus large": {
+   "version": 1,
+   "date_debut": "2026-11-02",
+   "derniere_date": "2026-12-11",
+   "cash": 3168.7714023499993,
+   "parts_indice": 13.296104241457252,
+   "positions": [
+    {
+     "symbole": "AAPL",
+     "date_entree": "2026-11-27",
+     "prix_entree": 358.7193,
+     "actions": 4,
+     "cout": 1434.88,
+     "stop": 335.2193,
+     "objectif": 405.7192,
+     "jours": 10,
+     "dernier_cours": 338.65,
+     "perte_max": 94.0
+    },
+    {
+     "symbole": "PG",
+     "date_entree": "2026-12-03",
+     "prix_entree": 175.2376,
+     "actions": 11,
+     "cout": 1927.61,
+     "stop": 166.9321,
+     "objectif": 191.8485,
+     "jours": 6,
+     "dernier_cours": 173.06,
+     "perte_max": 91.36
+    },
+    {
+     "symbole": "MA",
+     "date_entree": "2026-12-07",
+     "prix_entree": 674.8873,
+     "actions": 2,
+     "cout": 1349.77,
+     "stop": 632.5607,
+     "objectif": 759.5404,
+     "jours": 4,
+     "dernier_cours": 661.33,
+     "perte_max": 84.65
+    },
+    {
+     "symbole": "V",
+     "date_entree": "2026-12-07",
+     "prix_entree": 433.7768,
+     "actions": 3,
+     "cout": 1301.33,
+     "stop": 407.4321,
+     "objectif": 486.4661,
+     "jours": 4,
+     "dernier_cours": 429.4,
+     "perte_max": 79.03
+    },
+    {
+     "symbole": "META",
+     "date_entree": "2026-12-08",
+     "prix_entree": 660.9503,
+     "actions": 1,
+     "cout": 660.95,
+     "stop": 581.0729,
+     "objectif": 820.7051,
+     "jours": 3,
+     "dernier_cours": 687.34,
+     "perte_max": 79.88
+    }
+   ],
+   "transactions": [
+    {
+     "symbole": "MSFT",
+     "date_entree": "2026-11-04",
+     "prix_entree": 556.0779,
+     "actions": 2,
+     "cout": 1112.16,
+     "stop": 510.7229,
+     "objectif": 646.7879,
+     "jours": 9,
+     "dernier_cours": 506.24,
+     "perte_max": 90.71,
+     "date_sortie": "2026-11-17",
+     "prix_sortie": 510.4675,
+     "motif": "stop",
+     "pnl": -91.22,
+     "r": -1.01
+    },
+    {
+     "symbole": "V",
+     "date_entree": "2026-11-02",
+     "prix_entree": 425.7228,
+     "actions": 4,
+     "cout": 1702.89,
+     "stop": 401.9022,
+     "objectif": 473.3639,
+     "jours": 13,
+     "dernier_cours": 402.25,
+     "perte_max": 95.28,
+     "date_sortie": "2026-11-19",
+     "prix_sortie": 401.7012,
+     "motif": "stop",
+     "pnl": -96.09,
+     "r": -1.01
+    },
+    {
+     "symbole": "MA",
+     "date_entree": "2026-11-02",
+     "prix_entree": 658.429,
+     "actions": 2,
+     "cout": 1316.86,
+     "stop": 620.0857,
+     "objectif": 735.1157,
+     "jours": 20,
+     "dernier_cours": 661.42,
+     "perte_max": 76.69,
+     "date_sortie": "2026-12-01",
+     "prix_sortie": 661.0893,
+     "motif": "20 jours écoulés",
+     "pnl": 5.32,
+     "r": 0.07
+    },
+    {
+     "symbole": "PG",
+     "date_entree": "2026-11-04",
+     "prix_entree": 167.4037,
+     "actions": 9,
+     "cout": 1506.63,
+     "stop": 156.7407,
+     "objectif": 188.7296,
+     "jours": 20,
+     "dernier_cours": 175.15,
+     "perte_max": 95.97,
+     "date_sortie": "2026-12-03",
+     "prix_sortie": 175.0624,
+     "motif": "20 jours écoulés",
+     "pnl": 68.93,
+     "r": 0.72
+    },
+    {
+     "symbole": "TSLA",
+     "date_entree": "2026-12-03",
+     "prix_entree": 424.9724,
+     "actions": 1,
+     "cout": 424.97,
+     "stop": 366.7507,
+     "objectif": 541.4157,
+     "jours": 2,
+     "dernier_cours": 368.12,
+     "perte_max": 58.22,
+     "date_sortie": "2026-12-07",
+     "prix_sortie": 366.5673,
+     "motif": "stop",
+     "pnl": -58.4,
+     "r": -1.0
+    },
+    {
+     "symbole": "KO",
+     "date_entree": "2026-11-09",
+     "prix_entree": 96.078,
+     "actions": 16,
+     "cout": 1537.25,
+     "stop": 90.1393,
+     "objectif": 107.9554,
+     "jours": 20,
+     "dernier_cours": 97.05,
+     "perte_max": 95.02,
+     "date_sortie": "2026-12-08",
+     "prix_sortie": 97.0015,
+     "motif": "20 jours écoulés",
+     "pnl": 14.77,
+     "r": 0.16
+    }
+   ],
+   "historique": [
+    {
+     "date": "2026-11-02",
+     "valeur": 9998.49,
+     "indice": 10000.0,
+     "entrees": [
+      "MA",
+      "V"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-03",
+     "valeur": 9956.29,
+     "indice": 10029.92,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-04",
+     "valeur": 10070.58,
+     "indice": 10195.59,
+     "entrees": [
+      "PG",
+      "MSFT"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-05",
+     "valeur": 9939.42,
+     "indice": 9746.04,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-06",
+     "valeur": 9907.28,
+     "indice": 9776.49,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-09",
+     "valeur": 9966.19,
+     "indice": 10007.84,
+     "entrees": [
+      "KO"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-10",
+     "valeur": 9968.71,
+     "indice": 9971.01,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-11",
+     "valeur": 9960.27,
+     "indice": 10102.51,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-12",
+     "valeur": 9927.96,
+     "indice": 10066.75,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-13",
+     "valeur": 10013.59,
+     "indice": 10030.18,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-16",
+     "valeur": 10038.31,
+     "indice": 9838.45,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-17",
+     "valeur": 9929.81,
+     "indice": 9738.6,
+     "entrees": [],
+     "sorties": [
+      [
+       "MSFT",
+       -91.22
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-18",
+     "valeur": 9894.82,
+     "indice": 9708.82,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-19",
+     "valeur": 9753.04,
+     "indice": 9518.28,
+     "entrees": [],
+     "sorties": [
+      [
+       "V",
+       -96.09
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-20",
+     "valeur": 9779.3,
+     "indice": 9171.79,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-23",
+     "valeur": 9783.39,
+     "indice": 9603.64,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-24",
+     "valeur": 9860.98,
+     "indice": 9556.97,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-25",
+     "valeur": 9892.4,
+     "indice": 9529.32,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-27",
+     "valeur": 9899.29,
+     "indice": 9683.82,
+     "entrees": [
+      "AAPL"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-30",
+     "valeur": 9852.29,
+     "indice": 9744.98,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-01",
+     "valeur": 9795.87,
+     "indice": 9826.49,
+     "entrees": [],
+     "sorties": [
+      [
+       "MA",
+       5.32
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-02",
+     "valeur": 9825.21,
+     "indice": 9823.96,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-03",
+     "valeur": 9818.64,
+     "indice": 9828.21,
+     "entrees": [
+      "TSLA",
+      "PG"
+     ],
+     "sorties": [
+      [
+       "PG",
+       68.93
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-04",
+     "valeur": 9822.56,
+     "indice": 9680.63,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-07",
+     "valeur": 9811.23,
+     "indice": 9588.35,
+     "entrees": [
+      "MA",
+      "V"
+     ],
+     "sorties": [
+      [
+       "TSLA",
+       -58.4
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-08",
+     "valeur": 9860.74,
+     "indice": 9631.17,
+     "entrees": [
+      "META"
+     ],
+     "sorties": [
+      [
+       "KO",
+       14.77
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-09",
+     "valeur": 9843.41,
+     "indice": 9636.35,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-10",
+     "valeur": 9713.07,
+     "indice": 9353.81,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-11",
+     "valeur": 9725.23,
+     "indice": 9377.61,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    }
+   ],
+   "erreurs": [],
+   "pic": 10070.579999999998,
+   "reglages": {
+    "atr_stop": 3.0
+   },
+   "dernier_lot": [
+    "2026-12-11"
+   ]
+  },
+  "Objectif plus lointain": {
+   "version": 1,
+   "date_debut": "2026-11-02",
+   "derniere_date": "2026-12-11",
+   "cash": 4077.7175543000008,
+   "parts_indice": 13.296104241457252,
+   "positions": [
+    {
+     "symbole": "PG",
+     "date_entree": "2026-12-03",
+     "prix_entree": 175.2376,
+     "actions": 11,
+     "cout": 1927.61,
+     "stop": 169.6714,
+     "objectif": 191.9361,
+     "jours": 6,
+     "dernier_cours": 173.06,
+     "perte_max": 61.23
+    },
+    {
+     "symbole": "MA",
+     "date_entree": "2026-12-07",
+     "prix_entree": 674.8873,
+     "actions": 2,
+     "cout": 1349.77,
+     "stop": 646.5571,
+     "objectif": 759.8778,
+     "jours": 4,
+     "dernier_cours": 661.33,
+     "perte_max": 56.66
+    },
+    {
+     "symbole": "V",
+     "date_entree": "2026-12-07",
+     "prix_entree": 433.7768,
+     "actions": 4,
+     "cout": 1735.11,
+     "stop": 416.1414,
+     "objectif": 486.6829,
+     "jours": 4,
+     "dernier_cours": 429.4,
+     "perte_max": 70.54
+    },
+    {
+     "symbole": "META",
+     "date_entree": "2026-12-08",
+     "prix_entree": 660.9503,
+     "actions": 1,
+     "cout": 660.95,
+     "stop": 607.5886,
+     "objectif": 821.0354,
+     "jours": 3,
+     "dernier_cours": 687.34,
+     "perte_max": 53.36
+    }
+   ],
+   "transactions": [
+    {
+     "symbole": "MA",
+     "date_entree": "2026-11-02",
+     "prix_entree": 658.429,
+     "actions": 3,
+     "cout": 1975.29,
+     "stop": 632.7571,
+     "objectif": 735.4449,
+     "jours": 13,
+     "dernier_cours": 626.5,
+     "perte_max": 77.02,
+     "date_sortie": "2026-11-19",
+     "prix_sortie": 632.4407,
+     "motif": "stop",
+     "pnl": -77.97,
+     "r": -1.01
+    },
+    {
+     "symbole": "V",
+     "date_entree": "2026-11-02",
+     "prix_entree": 425.7228,
+     "actions": 4,
+     "cout": 1702.89,
+     "stop": 409.7714,
+     "objectif": 473.5768,
+     "jours": 13,
+     "dernier_cours": 402.25,
+     "perte_max": 63.81,
+     "date_sortie": "2026-11-19",
+     "prix_sortie": 409.5665,
+     "motif": "stop",
+     "pnl": -64.62,
+     "r": -1.01
+    },
+    {
+     "symbole": "LLY",
+     "date_entree": "2026-11-04",
+     "prix_entree": 1418.699,
+     "actions": 1,
+     "cout": 1418.7,
+     "stop": 1324.9871,
+     "objectif": 1699.8347,
+     "jours": 20,
+     "dernier_cours": 1390.95,
+     "perte_max": 93.71,
+     "date_sortie": "2026-12-03",
+     "prix_sortie": 1390.2545,
+     "motif": "20 jours écoulés",
+     "pnl": -28.45,
+     "r": -0.3
+    },
+    {
+     "symbole": "PG",
+     "date_entree": "2026-11-04",
+     "prix_entree": 167.4037,
+     "actions": 12,
+     "cout": 2008.84,
+     "stop": 160.2671,
+     "objectif": 188.8133,
+     "jours": 20,
+     "dernier_cours": 175.15,
+     "perte_max": 85.64,
+     "date_sortie": "2026-12-03",
+     "prix_sortie": 175.0624,
+     "motif": "20 jours écoulés",
+     "pnl": 91.91,
+     "r": 1.07
+    },
+    {
+     "symbole": "TSLA",
+     "date_entree": "2026-12-03",
+     "prix_entree": 424.9724,
+     "actions": 2,
+     "cout": 849.94,
+     "stop": 386.0871,
+     "objectif": 541.6282,
+     "jours": 2,
+     "dernier_cours": 368.12,
+     "perte_max": 77.77,
+     "date_sortie": "2026-12-07",
+     "prix_sortie": 370.6246,
+     "motif": "stop (ouverture sous le stop)",
+     "pnl": -108.69,
+     "r": -1.4
+    },
+    {
+     "symbole": "KO",
+     "date_entree": "2026-11-09",
+     "prix_entree": 96.078,
+     "actions": 20,
+     "cout": 1921.56,
+     "stop": 92.1029,
+     "objectif": 108.0034,
+     "jours": 20,
+     "dernier_cours": 97.05,
+     "perte_max": 79.5,
+     "date_sortie": "2026-12-08",
+     "prix_sortie": 97.0015,
+     "motif": "20 jours écoulés",
+     "pnl": 18.47,
+     "r": 0.23
+    },
+    {
+     "symbole": "AAPL",
+     "date_entree": "2026-11-27",
+     "prix_entree": 358.7193,
+     "actions": 5,
+     "cout": 1793.6,
+     "stop": 342.9929,
+     "objectif": 405.8984,
+     "jours": 9,
+     "dernier_cours": 341.43,
+     "perte_max": 78.63,
+     "date_sortie": "2026-12-10",
+     "prix_sortie": 342.8214,
+     "motif": "stop",
+     "pnl": -79.49,
+     "r": -1.01
+    }
+   ],
+   "historique": [
+    {
+     "date": "2026-11-02",
+     "valeur": 9998.16,
+     "indice": 10000.0,
+     "entrees": [
+      "MA",
+      "V"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-03",
+     "valeur": 9945.04,
+     "indice": 10029.92,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-04",
+     "valeur": 10084.43,
+     "indice": 10195.59,
+     "entrees": [
+      "LLY",
+      "PG"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-05",
+     "valeur": 9922.33,
+     "indice": 9746.04,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-06",
+     "valeur": 9881.78,
+     "indice": 9776.49,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-09",
+     "valeur": 9981.18,
+     "indice": 10007.84,
+     "entrees": [
+      "KO"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-10",
+     "valeur": 10035.65,
+     "indice": 9971.01,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-11",
+     "valeur": 10057.84,
+     "indice": 10102.51,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-12",
+     "valeur": 10004.2,
+     "indice": 10066.75,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-13",
+     "valeur": 10125.43,
+     "indice": 10030.18,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-16",
+     "valeur": 10161.2,
+     "indice": 9838.45,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-17",
+     "valeur": 10028.98,
+     "indice": 9738.6,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-18",
+     "valeur": 9951.74,
+     "indice": 9708.82,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-19",
+     "valeur": 9795.43,
+     "indice": 9518.28,
+     "entrees": [],
+     "sorties": [
+      [
+       "MA",
+       -77.97
+      ],
+      [
+       "V",
+       -64.62
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-20",
+     "valeur": 9827.66,
+     "indice": 9171.79,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-23",
+     "valeur": 9825.71,
+     "indice": 9603.64,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-24",
+     "valeur": 9937.94,
+     "indice": 9556.97,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-25",
+     "valeur": 9931.09,
+     "indice": 9529.32,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-27",
+     "valeur": 9922.11,
+     "indice": 9683.82,
+     "entrees": [
+      "AAPL"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-30",
+     "valeur": 9873.35,
+     "indice": 9744.98,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-01",
+     "valeur": 9791.44,
+     "indice": 9826.49,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-02",
+     "valeur": 9863.45,
+     "indice": 9823.96,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-03",
+     "valeur": 9835.58,
+     "indice": 9828.21,
+     "entrees": [
+      "TSLA",
+      "PG"
+     ],
+     "sorties": [
+      [
+       "LLY",
+       -28.45
+      ],
+      [
+       "PG",
+       91.91
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-04",
+     "valeur": 9827.89,
+     "indice": 9680.63,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-07",
+     "valeur": 9786.44,
+     "indice": 9588.35,
+     "entrees": [
+      "MA",
+      "V"
+     ],
+     "sorties": [
+      [
+       "TSLA",
+       -108.69
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-08",
+     "valeur": 9847.1,
+     "indice": 9631.17,
+     "entrees": [
+      "META"
+     ],
+     "sorties": [
+      [
+       "KO",
+       18.47
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-09",
+     "valeur": 9830.24,
+     "indice": 9636.35,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-10",
+     "valeur": 9686.81,
+     "indice": 9353.81,
+     "entrees": [],
+     "sorties": [
+      [
+       "AAPL",
+       -79.49
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-11",
+     "valeur": 9708.98,
+     "indice": 9377.61,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    }
+   ],
+   "erreurs": [],
+   "pic": 10161.2,
+   "reglages": {
+    "objectif_r": 3.0
+   },
+   "dernier_lot": [
+    "2026-12-11"
+   ]
+  },
+  "Sorties plus rapides": {
+   "version": 1,
+   "date_debut": "2026-11-02",
+   "derniere_date": "2026-12-11",
+   "cash": 6072.58329275,
+   "parts_indice": 13.296104241457252,
+   "positions": [
+    {
+     "symbole": "MA",
+     "date_entree": "2026-12-07",
+     "prix_entree": 674.8873,
+     "actions": 2,
+     "cout": 1349.77,
+     "stop": 646.5571,
+     "objectif": 731.5476,
+     "jours": 4,
+     "dernier_cours": 661.33,
+     "perte_max": 56.66
+    },
+    {
+     "symbole": "V",
+     "date_entree": "2026-12-07",
+     "prix_entree": 433.7768,
+     "actions": 4,
+     "cout": 1735.11,
+     "stop": 416.1414,
+     "objectif": 469.0475,
+     "jours": 4,
+     "dernier_cours": 429.4,
+     "perte_max": 70.54
+    },
+    {
+     "symbole": "META",
+     "date_entree": "2026-12-08",
+     "prix_entree": 660.9503,
+     "actions": 1,
+     "cout": 660.95,
+     "stop": 607.5886,
+     "objectif": 767.6737,
+     "jours": 3,
+     "dernier_cours": 687.34,
+     "perte_max": 53.36
+    }
+   ],
+   "transactions": [
+    {
+     "symbole": "MA",
+     "date_entree": "2026-11-02",
+     "prix_entree": 658.429,
+     "actions": 3,
+     "cout": 1975.29,
+     "stop": 632.7571,
+     "objectif": 709.7729,
+     "jours": 10,
+     "dernier_cours": 661.71,
+     "perte_max": 77.02,
+     "date_sortie": "2026-11-16",
+     "prix_sortie": 661.3791,
+     "motif": "10 jours écoulés",
+     "pnl": 8.85,
+     "r": 0.11
+    },
+    {
+     "symbole": "V",
+     "date_entree": "2026-11-02",
+     "prix_entree": 425.7228,
+     "actions": 4,
+     "cout": 1702.89,
+     "stop": 409.7714,
+     "objectif": 457.6255,
+     "jours": 10,
+     "dernier_cours": 426.46,
+     "perte_max": 63.81,
+     "date_sortie": "2026-11-16",
+     "prix_sortie": 426.2468,
+     "motif": "10 jours écoulés",
+     "pnl": 2.1,
+     "r": 0.03
+    },
+    {
+     "symbole": "LLY",
+     "date_entree": "2026-11-04",
+     "prix_entree": 1418.699,
+     "actions": 1,
+     "cout": 1418.7,
+     "stop": 1324.9871,
+     "objectif": 1606.1228,
+     "jours": 10,
+     "dernier_cours": 1382.75,
+     "perte_max": 93.71,
+     "date_sortie": "2026-11-18",
+     "prix_sortie": 1382.0586,
+     "motif": "10 jours écoulés",
+     "pnl": -36.64,
+     "r": -0.39
+    },
+    {
+     "symbole": "PG",
+     "date_entree": "2026-11-04",
+     "prix_entree": 167.4037,
+     "actions": 12,
+     "cout": 2008.84,
+     "stop": 160.2671,
+     "objectif": 181.6768,
+     "jours": 10,
+     "dernier_cours": 170.29,
+     "perte_max": 85.64,
+     "date_sortie": "2026-11-18",
+     "prix_sortie": 170.2049,
+     "motif": "10 jours écoulés",
+     "pnl": 33.62,
+     "r": 0.39
+    },
+    {
+     "symbole": "KO",
+     "date_entree": "2026-11-09",
+     "prix_entree": 96.078,
+     "actions": 20,
+     "cout": 1921.56,
+     "stop": 92.1029,
+     "objectif": 104.0282,
+     "jours": 10,
+     "dernier_cours": 95.88,
+     "perte_max": 79.5,
+     "date_sortie": "2026-11-23",
+     "prix_sortie": 95.8321,
+     "motif": "10 jours écoulés",
+     "pnl": -4.92,
+     "r": -0.06
+    },
+    {
+     "symbole": "TSLA",
+     "date_entree": "2026-12-03",
+     "prix_entree": 424.9724,
+     "actions": 2,
+     "cout": 849.94,
+     "stop": 386.0871,
+     "objectif": 502.7429,
+     "jours": 2,
+     "dernier_cours": 368.12,
+     "perte_max": 77.77,
+     "date_sortie": "2026-12-07",
+     "prix_sortie": 370.6246,
+     "motif": "stop (ouverture sous le stop)",
+     "pnl": -108.69,
+     "r": -1.4
+    },
+    {
+     "symbole": "PG",
+     "date_entree": "2026-11-25",
+     "prix_entree": 173.3166,
+     "actions": 11,
+     "cout": 1906.48,
+     "stop": 166.9214,
+     "objectif": 186.107,
+     "jours": 10,
+     "dernier_cours": 173.73,
+     "perte_max": 70.35,
+     "date_sortie": "2026-12-10",
+     "prix_sortie": 173.6431,
+     "motif": "10 jours écoulés",
+     "pnl": 3.59,
+     "r": 0.05
+    },
+    {
+     "symbole": "AAPL",
+     "date_entree": "2026-11-27",
+     "prix_entree": 358.7193,
+     "actions": 5,
+     "cout": 1793.6,
+     "stop": 342.9929,
+     "objectif": 390.172,
+     "jours": 9,
+     "dernier_cours": 341.43,
+     "perte_max": 78.63,
+     "date_sortie": "2026-12-10",
+     "prix_sortie": 342.8214,
+     "motif": "stop",
+     "pnl": -79.49,
+     "r": -1.01
+    }
+   ],
+   "historique": [
+    {
+     "date": "2026-11-02",
+     "valeur": 9998.16,
+     "indice": 10000.0,
+     "entrees": [
+      "MA",
+      "V"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-03",
+     "valeur": 9945.04,
+     "indice": 10029.92,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-04",
+     "valeur": 10084.43,
+     "indice": 10195.59,
+     "entrees": [
+      "LLY",
+      "PG"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-05",
+     "valeur": 9922.33,
+     "indice": 9746.04,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-06",
+     "valeur": 9881.78,
+     "indice": 9776.49,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-09",
+     "valeur": 9981.18,
+     "indice": 10007.84,
+     "entrees": [
+      "KO"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-10",
+     "valeur": 10035.65,
+     "indice": 9971.01,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-11",
+     "valeur": 10057.84,
+     "indice": 10102.51,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-12",
+     "valeur": 10004.2,
+     "indice": 10066.75,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-13",
+     "valeur": 10125.43,
+     "indice": 10030.18,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-16",
+     "valeur": 10159.35,
+     "indice": 9838.45,
+     "entrees": [],
+     "sorties": [
+      [
+       "MA",
+       8.85
+      ],
+      [
+       "V",
+       2.1
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-17",
+     "valeur": 10113.83,
+     "indice": 9738.6,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-18",
+     "valeur": 10048.16,
+     "indice": 9708.82,
+     "entrees": [],
+     "sorties": [
+      [
+       "LLY",
+       -36.64
+      ],
+      [
+       "PG",
+       33.62
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-19",
+     "valeur": 10008.16,
+     "indice": 9518.28,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-20",
+     "valeur": 10026.16,
+     "indice": 9171.79,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-23",
+     "valeur": 10003.0,
+     "indice": 9603.64,
+     "entrees": [],
+     "sorties": [
+      [
+       "KO",
+       -4.92
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-24",
+     "valeur": 10003.0,
+     "indice": 9556.97,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-25",
+     "valeur": 10002.05,
+     "indice": 9529.32,
+     "entrees": [
+      "PG"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-27",
+     "valeur": 9997.08,
+     "indice": 9683.82,
+     "entrees": [
+      "AAPL"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-11-30",
+     "valeur": 9975.48,
+     "indice": 9744.98,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-01",
+     "valeur": 9951.09,
+     "indice": 9826.49,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-02",
+     "valeur": 9975.19,
+     "indice": 9823.96,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-03",
+     "valeur": 9963.4,
+     "indice": 9828.21,
+     "entrees": [
+      "TSLA"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-04",
+     "valeur": 9938.31,
+     "indice": 9680.63,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-07",
+     "valeur": 9884.46,
+     "indice": 9588.35,
+     "entrees": [
+      "MA",
+      "V"
+     ],
+     "sorties": [
+      [
+       "TSLA",
+       -108.69
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-08",
+     "valeur": 9931.89,
+     "indice": 9631.17,
+     "entrees": [
+      "META"
+     ],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-09",
+     "valeur": 9915.03,
+     "indice": 9636.35,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-10",
+     "valeur": 9770.64,
+     "indice": 9353.81,
+     "entrees": [],
+     "sorties": [
+      [
+       "PG",
+       3.59
+      ],
+      [
+       "AAPL",
+       -79.49
+      ]
+     ],
+     "bloque": false
+    },
+    {
+     "date": "2026-12-11",
+     "valeur": 9800.18,
+     "indice": 9377.61,
+     "entrees": [],
+     "sorties": [],
+     "bloque": false
+    }
+   ],
+   "erreurs": [],
+   "pic": 10159.354515,
+   "reglages": {
+    "duree_max": 10
+   },
+   "dernier_lot": [
+    "2026-12-11"
+   ]
+  }
+ },
+ "dernier_lot": [
+  "2026-12-11"
+ ]
+}
